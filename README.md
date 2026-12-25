@@ -1,4 +1,5 @@
-🚨 IMPORTANT: The live website link for FlowNet has been updated. Please evaluate using this new link:flownet-olive.vercel.app
+🚨 IMPORTANT: The live website link for FlowNet has been updated. Please evaluate using this new link:
+flownet-olive.vercel.app
 # FlowNet - Complete Package
 
 Everything for the FlowNet urban flood-nowcasting demo in one place.
